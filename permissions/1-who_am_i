@@ -1,6 +1,2 @@
 #!/bin/bash
-<<<<<<< HEAD
-id -un
-=======
 whoami
->>>>>>> 4bb59de (Add 1-who_am_i script)
