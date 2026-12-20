@@ -1,2 +1,2 @@
 #!/bin/bash
-chown -hR vincent:staff -- * .[!.]* ..?* 2>/dev/null || true
+chown -R vincent:staff *
